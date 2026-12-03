@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %} {% endblock %}</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <nav>
+        {% if "id" in session %}
+        <a href="/dashboard/{{session['username']}}">Notes App</a>
+        <p>Hello {{session['username]}}</p>
+        <a href="/logout">Logout</a>
+        {% else %}
+        <a href="/">Notes App</a>
+        <a href="/register">Register</a>
+        <a href="/login">Login</a>
+        {% endif %}
+    </nav>
+
+    {% block content %}
+    {% endblock %}
+
+    <footer>
+        <br><br>
+        <p>2026 @Copyrights Reserved</p>
+    </footer>
+</body>
+</html>

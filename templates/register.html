@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block title %}Login{% endblock %}
+
+{% block content %}
+
+<h1>Login</h1>
+
+<form method="post">
+
+    <label for="username">Enter the username: </label>
+    <input type="text" name="username">
+
+    <label for="email">Enter the email: </label>
+    <input type="email" name="email">
+
+    <label for="password">Enter the password: </label>
+    <input type="password" name="password">
+
+    <input type="submit" value="Register">
+</form>
+   <p>If You're already registered? <a href="/login">Login</a></p>
+   <br>
+   <p>{{info if info}}</p>
+
+   {% endblock %}
